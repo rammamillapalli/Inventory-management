@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: raghu-inventory-api
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: raghu-inventory-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@raghuramayya.com
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: CORS_ORIGIN
+        value: https://raghu-inventory-web.onrender.com
+      - key: AUTO_INIT_DB
+        value: true
+
+  - type: web
+    name: raghu-inventory-web
+    env: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://raghu-inventory-api.onrender.com/api
+
+databases:
+  - name: raghu-inventory-db

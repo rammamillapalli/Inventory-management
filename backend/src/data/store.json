@@ -1,0 +1,84 @@
+{
+  "transactions": [
+    {
+      "id": "txn-1001",
+      "date": "2026-03-17",
+      "productId": "zigzag-80mm",
+      "color": "Red",
+      "type": "production",
+      "quantity": 1800,
+      "createdAt": "2026-03-17T08:00:00.000Z",
+      "updatedAt": "2026-03-17T08:00:00.000Z"
+    },
+    {
+      "id": "txn-1002",
+      "date": "2026-03-17",
+      "productId": "square-60mm",
+      "color": "White",
+      "type": "production",
+      "quantity": 1200,
+      "createdAt": "2026-03-17T09:00:00.000Z",
+      "updatedAt": "2026-03-17T09:00:00.000Z"
+    },
+    {
+      "id": "txn-1003",
+      "date": "2026-03-18",
+      "productId": "waves",
+      "color": "Yellow",
+      "type": "production",
+      "quantity": 900,
+      "createdAt": "2026-03-18T07:30:00.000Z",
+      "updatedAt": "2026-03-18T07:30:00.000Z"
+    },
+    {
+      "id": "txn-1004",
+      "date": "2026-03-18",
+      "productId": "kerbs",
+      "color": "Black",
+      "type": "production",
+      "quantity": 400,
+      "createdAt": "2026-03-18T10:15:00.000Z",
+      "updatedAt": "2026-03-18T10:15:00.000Z"
+    },
+    {
+      "id": "txn-1005",
+      "date": "2026-03-19",
+      "productId": "zigzag-80mm",
+      "color": "Red",
+      "type": "delivery",
+      "quantity": 650,
+      "createdAt": "2026-03-19T12:00:00.000Z",
+      "updatedAt": "2026-03-19T12:00:00.000Z"
+    },
+    {
+      "id": "txn-1006",
+      "date": "2026-03-19",
+      "productId": "square-60mm",
+      "color": "White",
+      "type": "delivery",
+      "quantity": 300,
+      "createdAt": "2026-03-19T12:30:00.000Z",
+      "updatedAt": "2026-03-19T12:30:00.000Z"
+    },
+    {
+      "id": "txn-1007",
+      "date": "2026-03-20",
+      "productId": "drain-sassur",
+      "color": "Black",
+      "type": "production",
+      "quantity": 250,
+      "createdAt": "2026-03-20T08:45:00.000Z",
+      "updatedAt": "2026-03-20T08:45:00.000Z"
+    },
+    {
+      "id": "txn-1008",
+      "date": "2026-03-20",
+      "productId": "waves",
+      "color": "Yellow",
+      "type": "delivery",
+      "quantity": 150,
+      "createdAt": "2026-03-20T14:10:00.000Z",
+      "updatedAt": "2026-03-20T14:10:00.000Z"
+    }
+  ]
+}
